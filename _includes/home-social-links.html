@@ -1,7 +1,7 @@
 {%- comment -%}
-  A compact set of contact icons (email, GitHub, Google Scholar) shown
+  A compact set of icons (email, GitHub, Google Scholar, CV) shown
   right below the subtitle on the homepage. Reuses the same markup style
-  as social-networks-links.html but only surfaces these three links.
+  as social-networks-links.html but only surfaces these links.
 {%- endcomment -%}
 <ul class="list-inline text-center home-social-links" role="list">
 
@@ -40,5 +40,15 @@
     </a>
   </li>
   {%- endif -%}
+
+  <li class="list-inline-item">
+    <a href="/assets/cv/Amran_Yatmeidhy_CV.pdf" title="Download CV">
+      <span class="fa-stack fa-lg" aria-hidden="true">
+        <i class="fas fa-circle fa-stack-2x"></i>
+        <i class="fas fa-file-pdf fa-stack-1x fa-inverse"></i>
+      </span>
+      <span class="sr-only">Download CV</span>
+    </a>
+  </li>
 
 </ul>
