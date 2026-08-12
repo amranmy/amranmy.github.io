@@ -10,3 +10,13 @@
     font-size: 3rem;
   }
 }
+
+/* Contact icons shown below the subtitle on the homepage */
+.home-social-links {
+  margin: 1.25rem 0 0;
+  padding: 0;
+}
+.home-social-links .list-inline-item:not(:last-child) {
+  margin-right: 0.625rem;
+}
+
