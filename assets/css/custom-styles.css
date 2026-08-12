@@ -1,0 +1,12 @@
+/* Custom overrides on top of beautifuljekyll.css */
+
+/* Shrink the big page-title heading (About Me, Publications, etc.) */
+.intro-header .page-heading h1 {
+  font-size: 2.25rem;
+}
+
+@media (min-width: 1200px) {
+  .intro-header .page-heading h1 {
+    font-size: 3rem;
+  }
+}
